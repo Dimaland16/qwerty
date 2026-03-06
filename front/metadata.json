@@ -1,0 +1,5 @@
+{
+  "name": "Meme Reviewer",
+  "description": "A modern, Tinder-like meme review application with a golden collection gallery and a CRM for managing Telegram channels.",
+  "requestFramePermissions": []
+}
